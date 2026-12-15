@@ -4,8 +4,7 @@ HauHet plc.
 hauhet.co
 
 We are HauHet
-AI Energy Sector
-Advanced Distribution Management System
+Web AI! Agency
 
 Headquarters
 HauHet plc. – Xolo Go OU
